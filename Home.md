@@ -3,7 +3,7 @@ El siguiente informe de laboratorio presenta los resultados obtenidos al medir t
 
 # Objetivos
 ## Objetivo General
-Realizar mediciones y analizar tres circuitos eléctricos distintos con el fin de comprobar su comportamiento y validar los cálculos teóricos correspondientes
+Realizar mediciones y analizar tres circuitos eléctricos distintos con el fin de comprobar su comportamiento y validar los cálculos teóricos correspondientes.
 
 
 
